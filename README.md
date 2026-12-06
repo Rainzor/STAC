@@ -50,7 +50,7 @@ Feed-forward 3D models such as [STream3R](https://github.com/NIRVANALAN/STream3R
 | ------------------ | -------------- | ----------------- | ------------------------- |
 | Attention          | All frames     | Sliding window    | Window + voxel retrieval  |
 | Memory scaling     | $O(N)$         | $O(W)$ fixed window | $O(W)$ + bounded voxel pool |
-| Long-video support | ✗ (OOM)        | ✓ (no history)    | ✓ (with spatial memory)   |
+| Long-video support | ✗ (OOM)        | ✗ (no history)    | ✓ (with spatial memory)   |
 
 ![STAC overview](./assets/stac-overview.png)
 
